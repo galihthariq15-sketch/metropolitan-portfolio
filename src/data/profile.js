@@ -1,0 +1,45 @@
+export const profile = {
+  brand: 'METROPOLIS',
+  tagline: 'Building Systems. Creating Experiences.',
+  name: 'GALIH THAARIQ HIDAYAT',
+  shortName: 'Galih Thaariq',
+  role: 'Internet Engineering Technology Student',
+  university: 'Universitas Gadjah Mada',
+  faculty: 'Sekolah Vokasi · Teknologi Rekayasa Internet',
+  location: 'Yogyakarta, Indonesia',
+  coordinates: '7.7713° S, 110.3775° E',
+  heroSummary:
+    'Exploring digital infrastructure, network systems, and creative technology.',
+  typingRoles: [
+    'Network Infrastructure & Routing',
+    'Digital Systems & Web Engineering',
+    'Embedded Prototyping & IoT',
+    'Creative Direction & Visual Systems',
+  ],
+  bio: [
+    'Mahasiswa Teknologi Rekayasa Internet di Universitas Gadjah Mada yang tertarik menjembatani fondasi teknis infrastruktur jaringan dengan kepekaan desain visual modern.',
+    'Melalui proyek laboratorium, pengembangan sistem tertanam, serta keterlibatan aktif di organisasi dan kepanitiaan kampus, saya terbiasa membangun solusi yang fungsional, terstruktur, dan nyaman digunakan.',
+  ],
+  interests: [
+    'Network Engineering',
+    'Routing & Switching',
+    'Web Engineering',
+    'Embedded Systems',
+    'Creative Direction',
+    'UI/UX Systems',
+  ],
+  stats: [
+    { value: '05+', label: 'Featured Projects', code: 'IDX-01' },
+    { value: '03', label: 'Major Organizations', code: 'IDX-02' },
+    { value: '04', label: 'Technical Domains', code: 'IDX-03' },
+    { value: 'UGM', label: 'Sekolah Vokasi', code: 'IDX-04' },
+  ],
+  cvPath: '/cv.pdf',
+  email: 'galihthaariq.work@gmail.com',
+  socials: [
+    { label: 'Email', handle: 'galihthaariq.work@gmail.com', href: 'mailto:galihthaariq.work@gmail.com' },
+    { label: 'LinkedIn', handle: 'linkedin.com/in/galihthaariq', href: 'https://www.linkedin.com/in/galihthaariq' },
+    { label: 'GitHub', handle: 'github.com/galihthaariq', href: 'https://github.com/galihthaariq' },
+    { label: 'Instagram', handle: '@galihthaariq', href: 'https://www.instagram.com/galihthaariq' },
+  ],
+}
